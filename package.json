@@ -1,0 +1,1 @@
+{"name":"kafe-pos-cloud","version":"2.0.0","scripts":{"start":"node --env-file=.env local.js"},"dependencies":{"express":"^4.19.2","pg":"^8.13.0","qrcode":"^1.5.4"}}
